@@ -27,25 +27,6 @@ Pokédex embarcada que identifica os 151 Pokémon originais (Gen I) usando uma r
 4. Display mostra: sprite do Pokémon + nome + tipo + barra de confiança
 5. (Opcional) Áudio com a descrição da Pokédex
 
-## Estrutura do repositório
-
-```
-pokedex-esp32/
-├── dataset/              # Scripts e info do dataset
-│   ├── collector.py      # Baixa imagens de múltiplas fontes
-│   └── README.md         # Instruções de coleta
-├── training/             # Notebook de treino
-│   └── pokedex_train.ipynb
-├── firmware/             # Código Arduino do ESP32
-│   └── pokedex/
-│       ├── pokedex.ino
-│       ├── pokedex_model.h
-│       ├── labels.h
-│       └── ...
-├── scripts/              # Utilitários (gerador de sprites, etc.)
-└── docs/                 # Documentação adicional
-```
-
 ## Roadmap
 
 - [x] Coleta de dataset (sprites + cartas TCG)
@@ -61,7 +42,6 @@ Veja os READMEs específicos:
 
 - [Dataset](dataset/README.md) — como montar/expandir o dataset
 - [Treinamento](training/README.md) — como treinar/retreinar o modelo
-- [Firmware](firmware/README.md) — como compilar e gravar no ESP32
 
 ## Resultados
 
